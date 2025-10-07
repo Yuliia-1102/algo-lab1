@@ -1,0 +1,19 @@
+﻿+ aa
++ f
++ ba
++ g
++ g
+? g
+? aa
+? f
+- aa
+- a
+- a
+? a
++ a
+? a
++ aa
++ g
++ g
++ f
+#
